@@ -1,0 +1,6 @@
+{
+  "name": "민트밸런스 - 마운자로 근손실 방지 코치",
+  "description": "마운자로 투여 중 근손실을 막고 근육량을 지키며 체지방을 감량하는 교대근무 맞춤 식단·머신운동·체성분 관리 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
